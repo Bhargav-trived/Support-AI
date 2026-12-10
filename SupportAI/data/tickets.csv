@@ -1,0 +1,11 @@
+id,category,priority,issue,resolution
+KB001,Mapping,P3,IDoc failed with message mapping error due to missing mandatory field,Check the mapping trace to find the empty field. Correct the source data and reprocess the IDoc.
+KB002,Mapping,P3,Date format conversion failed in outbound EDI message,Verify the source date format against the mapping function. Fix the format and retest.
+KB003,Connectivity,P2,SFTP receiver channel failing with connection timeout,Check channel logs and test host and port. Confirm firewall rules with the network team and resend.
+KB004,Connectivity,P2,HTTP adapter returns 401 unauthorized from partner endpoint,Verify the credentials and certificate expiry. Update the channel and resend failed messages.
+KB005,Monitoring,P2,Messages stuck in queue and not being processed,Find the first failed entry in the queue. Fix its cause and restart the queue.
+KB006,Monitoring,P3,Duplicate files delivered to partner,Check sender channel polling and processing mode. Confirm duplicate handling before resending.
+KB007,Configuration,P3,Outbound file created with wrong filename,Review the dynamic filename setting in the receiver channel and mapping. Correct and retest.
+KB008,Configuration,P3,No receiver determined for incoming message,Check receiver determination conditions against the payload values. Add the missing condition.
+KB009,Application,P1,Shipping documents not generated after release,Compare changes in the release. Check interface logs and escalate to the application owner. Consider rollback.
+KB010,Access,P4,User cannot log in to the monitoring tool,Confirm the account is active and roles are assigned. Raise an access request if missing.
